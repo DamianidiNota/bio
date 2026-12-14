@@ -200,13 +200,4 @@
 		"webp":"assets/portfolio/iqos.webp",
 		"desc": "eshop"
 	  }
-	  ,
-	  {
-		"id": 25, 
-        "title":"designsNDM",
-		"href": "https://damianidinota.github.io/designsNDM/",
-		"src": "assets/portfolio/designsndm.jpg",
-		"webp":"assets/portfolio/designsndm.webp",
-		"desc": "react website, planners"
-	  }
   ]
